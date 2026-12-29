@@ -2,20 +2,7 @@
 
 ## Hey, I’m Chaitanya.
 
-I write Python to explore machine learning and AI agents, and I build backend services with Java and Spring Boot. A question I keep coming back to is **what should someone be able to check for themselves when a model raises a warning?**
-
-Here’s a little test from [VerifiHire](https://github.com/ParamataChaitanya/VerifiHire). Imagine this lands in your inbox.
-
-> Pay a registration fee immediately to confirm your internship. WhatsApp only.
-
-<details>
-<summary><strong>What would you check before replying?</strong></summary>
-
-I’d start with the registration fee. The deadline puts pressure on you to pay, and the message gives you only one way to reach the recruiter. I’d look up the employer independently and check whether the role and the fee are genuine.
-
-VerifiHire flags the request for payment so a person can review it. The warning alone can’t establish fraud.
-
-</details>
+I’m a **B.Tech student** interested in AI, machine learning and software development. I use Python to explore how AI agents work and Java with Spring Boot to build backend services.
 
 ## Things I’ve built
 
@@ -23,7 +10,7 @@ VerifiHire flags the request for payment so a person can review it. The warning 
 
 ### [VerifiHire](https://github.com/ParamataChaitanya/VerifiHire)
 
-The prototype behind the example above. Its text models run locally on a Windows PC, so you can try a fictional offer on a CPU without a paid API key.
+VerifiHire highlights potential warning signs in job offers for people to review. Its text models run locally on a Windows PC, so you can try a fictional offer on a CPU without a paid API key.
 
 <img align="right" width="84" src="./crumbs.svg" alt="" />
 
