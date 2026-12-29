@@ -1,0 +1,44 @@
+name: Midnight snake
+on:
+  schedule:
+    - cron: "47 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: midnight-snake
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the public contribution calendar and renderer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/contents/.github/snake.cjs?ref=$GITHUB_SHA" \
+            -H 'Accept: application/vnd.github.raw+json' > snake.cjs
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" \
+            -f query='query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar { weeks { contributionDays { date weekday contributionLevel } } } } } }' \
+            --jq '.data.user.contributionsCollection.contributionCalendar.weeks' > calendar.json
+
+      - name: Render the arcade board
+        run: node snake.cjs < calendar.json
+
+      - name: Publish only changed artwork
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/contents/snake.svg"
+          previous=$(gh api "$endpoint?ref=$GITHUB_SHA" --jq .sha)
+          if [[ "$previous" == "$(git hash-object snake.svg)" ]]; then
+            echo "Already up to date"
+            exit 0
+          fi
+          base64 -w0 snake.svg > snake.b64
+          gh api -X PUT "$endpoint" -f branch=main -f sha="$previous" \
+            -f message="Refresh Midnight Workstation contribution snake" \
+            -F content=@snake.b64 --jq .commit.html_url
