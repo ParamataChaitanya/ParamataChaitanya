@@ -41,6 +41,34 @@ jobs:
           updated, count = re.subn(pattern, banner, text, count=1)
           if not count:
               raise SystemExit("Banner format changed. Leaving README untouched.")
+          # Stats theme, background, main text, secondary text, accent and highlight.
+          palettes = {
+              "morning": ("solarized", "fdf6e3", "17486b", "46646e", "087c87", "a66500"),
+              "evening": ("radical", "141321", "ffe4cb", "efacbc", "ff7195", "ffcc75"),
+              "midnight": ("tokyonight", "1a1b27", "e4dcff", "bcb3db", "bf91f3", "a6e6b2"),
+          }
+          card, bg, fg, muted, accent, glow = palettes[theme]
+          snake = "snake.svg" if theme == "midnight" else f"snake-{theme}.svg"
+          user = os.environ["GITHUB_REPOSITORY_OWNER"]
+          urls = {
+              "github-profile-summary-cards.vercel.app/api/cards/stats": f"username={user}&theme={card}",
+              "streak-stats.demolab.com/": (
+                  f"user={user}&hide_border=true&background={bg}&stroke={muted}&ring={accent}&fire={glow}"
+                  f"&currStreakNum={fg}&sideNums={fg}&currStreakLabel={glow}&sideLabels={accent}&dates={muted}"),
+              "github-readme-activity-graph.vercel.app/graph": (
+                  f"username={user}&bg_color={bg}&color={muted}&line={accent}&point={glow}"
+                  f"&area=true&area_color={accent}&hide_border=true&hide_title=true"),
+          }
+          updated, n = re.subn(r"^!\[[^\n\]]*\]\(\./snake(?:-morning|-evening)?\.svg\)",
+                               f"![{theme.title()} arcade snake on my contribution calendar](./{snake})",
+                               updated, flags=re.M)
+          assert n == 1, "Missing snake"
+          for endpoint, query in urls.items():
+              prefix = "https://" + endpoint + "?"
+              if "activity-graph" not in endpoint:
+                  query = query.replace("&", "&amp;")
+              updated, n = re.subn(re.escape(prefix) + r'[^"\s)]+', prefix + query, updated)
+              assert n == 1, endpoint
           if updated == text:
               print("Banner already matches.")
           else:

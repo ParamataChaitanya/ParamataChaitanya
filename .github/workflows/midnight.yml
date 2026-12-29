@@ -1,4 +1,4 @@
-name: Midnight snake
+name: Daily workstation snakes
 on:
   schedule:
     - cron: "47 18 * * *"
@@ -28,17 +28,26 @@ jobs:
       - name: Render the arcade board
         run: node snake.cjs < calendar.json
 
-      - name: Publish only changed artwork
+
+      - name: Publish the three boards together
         env:
           GH_TOKEN: ${{ github.token }}
+        shell: python
         run: |
-          endpoint="repos/$GITHUB_REPOSITORY/contents/snake.svg"
-          previous=$(gh api "$endpoint?ref=$GITHUB_SHA" --jq .sha)
-          if [[ "$previous" == "$(git hash-object snake.svg)" ]]; then
-            echo "Already up to date"
-            exit 0
-          fi
-          base64 -w0 snake.svg > snake.b64
-          gh api -X PUT "$endpoint" -f branch=main -f sha="$previous" \
-            -f message="Refresh Midnight Workstation contribution snake" \
-            -F content=@snake.b64 --jq .commit.html_url
+          import json, os, subprocess
+          from pathlib import Path
+
+          def api(path, **data):
+              cmd = ["gh", "api", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/git/" + path]
+              if data:
+                  cmd += ["-X", "PATCH" if path.startswith("refs/") else "POST", "--input", "-"]
+              return json.loads(subprocess.check_output(cmd, text=True, input=json.dumps(data) if data else None))
+
+          head = api("ref/heads/main")["object"]["sha"]
+          base = api("commits/" + head)["tree"]["sha"]
+          files = ["snake.svg", "snake-morning.svg", "snake-evening.svg"]
+          entries = [dict(path=f, type="blob", mode="100644", content=Path(f).read_text()) for f in files]
+          tree = api("trees", base_tree=base, tree=entries)["sha"]
+          if tree != base:
+              commit = api("commits", tree=tree, parents=[head], message="Refresh all three contribution boards")
+              api("refs/heads/main", sha=commit["sha"], force=False)
