@@ -35,8 +35,9 @@ jobs:
           api = ["gh", "api", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/contents/README.md"]
           current = json.loads(subprocess.check_output(api))
           text = base64.b64decode(current["content"]).decode()
-          pattern = r"^!\[Chaitanya at a [^\]\n]+\]\(\./(?:morning|evening|midnight)\.svg\)"
-          banner = f"![Chaitanya at a {theme} workstation overlooking the city](./{theme}.svg)"
+          pattern = r"^!\[Chaitanya at an? [^\]\n]+\]\(\./(?:morning|evening|midnight)\.svg\)"
+          article = 'an' if theme == 'evening' else 'a'
+          banner = f"![Chaitanya at {article} {theme} workstation overlooking the city](./{theme}.svg)"
           updated, count = re.subn(pattern, banner, text, count=1)
           if not count:
               raise SystemExit("Banner format changed. Leaving README untouched.")

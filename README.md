@@ -1,4 +1,4 @@
-![Chaitanya at a evening workstation overlooking the city](./evening.svg)
+![Chaitanya at an evening workstation overlooking the city](./evening.svg)
 
 ## Hey, I’m Chaitanya.
 
