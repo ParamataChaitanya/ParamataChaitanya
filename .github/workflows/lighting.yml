@@ -69,6 +69,15 @@ jobs:
                   query = query.replace("&", "&amp;")
               updated, n = re.subn(re.escape(prefix) + r'[^"\s)]+', prefix + query, updated)
               assert n == 1, endpoint
+          # Keep the project library, skyline and tool badges in the same scene.
+          for landmark in ("verify", "bakery", "payroll", "rail"):
+              pattern = rf"\./showcase/{landmark}-(?:morning|evening|midnight)\.svg"
+              updated, n = re.subn(pattern, f"./showcase/{landmark}-{theme}.svg", updated)
+              assert n == 1, landmark
+          badge_bg = {"morning": "10364c", "evening": "210f2a", "midnight": "100f27"}[theme]
+          badge_ink = {"morning": "78ecf2", "evening": "ffce7b", "midnight": "a6f4be"}[theme]
+          updated = re.sub(r"(https://img\.shields\.io/badge/[^)\s]+-)[0-9a-fA-F]{6}(\?style=flat-square&logo=\w+&logoColor=)[0-9a-fA-F]{6}",
+                           lambda m: m[1] + badge_bg + m[2] + badge_ink, updated)
           if updated == text:
               print("Banner already matches.")
           else:

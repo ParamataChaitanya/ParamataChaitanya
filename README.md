@@ -1,53 +1,51 @@
 ![Chaitanya at an evening workstation overlooking the city](./evening.svg)
 
-## Hey, I’m Chaitanya.
+**Chaitanya** &nbsp; · &nbsp; [Project library](#project-library) &nbsp; / &nbsp; [Toolkit](#toolkit) &nbsp; / &nbsp; [Activity](#activity)
 
 I’m a **B.Tech student** interested in AI, machine learning and software development. I use Python to explore how AI agents work and Java with Spring Boot to build backend services.
 
-## Things I’ve built
+## Project library
 
-<img align="right" width="84" src="./offer.svg" alt="" />
+[![VerifiHire · Machine learning — open repository](./showcase/verify-evening.svg)](https://github.com/ParamataChaitanya/VerifiHire)
 
-### [VerifiHire](https://github.com/ParamataChaitanya/VerifiHire)
+Review a job offer for warning signs. The text models run locally on a Windows CPU without a paid API key.
 
-VerifiHire highlights potential warning signs in job offers for people to review. Its text models run locally on a Windows PC, so you can try a fictional offer on a CPU without a paid API key.
+[![Sweet Crumbs · AI agents — open repository](./showcase/bakery-evening.svg)](https://github.com/ParamataChaitanya/24B11AI325_DriveReady_OPC_2026)
 
-<img align="right" width="84" src="./crumbs.svg" alt="" />
+A six-day bakery case study from Aditya University’s Drive Ready training. I connected AI agents to Google Sheets and explored how they plan tasks and retrieve information.
 
-### [Sweet Crumbs Home Bakery](https://github.com/ParamataChaitanya/24B11AI325_DriveReady_OPC_2026)
+[![Employee Payroll · Java backend — open repository](./showcase/payroll-evening.svg)](https://github.com/ParamataChaitanya/employee-payroll-system)
 
-What would an AI team for a home bakery need to remember, and what should it look up? Over six days of Aditya University’s Drive Ready training, I went from one language model API call to Google Sheets tools, retrieval and workflows with LangChain and LangGraph.
+One Spring Boot backend serves two clients. HR tools manage employee records over REST, and a SOAP service delivers payslips in XML.
 
-<img align="right" width="84" src="./payroll.svg" alt="" />
-
-### [Employee Payroll System](https://github.com/ParamataChaitanya/employee-payroll-system)
-
-One Spring Boot backend serves two kinds of clients. HR applications manage employee records through JSON REST APIs, while a SOAP service delivers payslips in XML.
-
-## Languages & tools
+## Toolkit
 
 **Programming languages**
 
-![Python](https://img.shields.io/badge/Python-19172e?style=flat-square&logo=python&logoColor=A6E6B2)
-![C++](https://img.shields.io/badge/C%2B%2B-19172e?style=flat-square&logo=cplusplus&logoColor=A6E6B2)
-![Java](https://img.shields.io/badge/Java-19172e?style=flat-square&logo=openjdk&logoColor=A6E6B2)
-![C](https://img.shields.io/badge/C-19172e?style=flat-square&logo=c&logoColor=A6E6B2)
+![Python](https://img.shields.io/badge/Python-210f2a?style=flat-square&logo=python&logoColor=ffce7b)
+![C++](https://img.shields.io/badge/C%2B%2B-210f2a?style=flat-square&logo=cplusplus&logoColor=ffce7b)
+![Java](https://img.shields.io/badge/Java-210f2a?style=flat-square&logo=openjdk&logoColor=ffce7b)
+![C](https://img.shields.io/badge/C-210f2a?style=flat-square&logo=c&logoColor=ffce7b)
 
 I use Python for machine learning and AI agents, and Java for backend services. My [LeetCode and CodeChef solutions](https://github.com/ParamataChaitanya/coding-solutions) span C++, Java and Python. In C, I’ve implemented [trees, queues, linked lists and sorting algorithms](https://github.com/ParamataChaitanya/DSA).
 
-**What I use them for**
+<details>
+<summary>Frameworks, databases and project details</summary>
+
 
 - **Machine learning** · VerifiHire uses scikit-learn for text models, pandas and NumPy for data processing, and Streamlit for the review interface.
 - **AI agents** · In Sweet Crumbs, I explored tool calls with LangChain, workflow planning with LangGraph and retrieval with ChromaDB.
 - **Backend & databases** · My payroll project uses Spring Boot, Spring Data JPA and MySQL. It exposes REST and SOAP services, with example requests for Postman and SoapUI.
 - **Web development** · My projects also include HTML, CSS and JavaScript for browser interfaces.
 
+</details>
+
 **Development environment**
 
-![Linux](https://img.shields.io/badge/Linux-19172e?style=flat-square&logo=linux&logoColor=A6E6B2)
-![Git](https://img.shields.io/badge/Git-19172e?style=flat-square&logo=git&logoColor=A6E6B2)
-![GitHub](https://img.shields.io/badge/GitHub-19172e?style=flat-square&logo=github&logoColor=A6E6B2)
-![Maven](https://img.shields.io/badge/Maven-19172e?style=flat-square&logo=apachemaven&logoColor=A6E6B2)
+![Linux](https://img.shields.io/badge/Linux-210f2a?style=flat-square&logo=linux&logoColor=ffce7b)
+![Git](https://img.shields.io/badge/Git-210f2a?style=flat-square&logo=git&logoColor=ffce7b)
+![GitHub](https://img.shields.io/badge/GitHub-210f2a?style=flat-square&logo=github&logoColor=ffce7b)
+![Maven](https://img.shields.io/badge/Maven-210f2a?style=flat-square&logo=apachemaven&logoColor=ffce7b)
 
 <details>
 <summary>What I’m learning</summary>
@@ -56,7 +54,7 @@ I’m exploring how an agent decides what to keep in memory and when to retrieve
 
 </details>
 
----
+## Activity
 
 ![Evening arcade snake on my contribution calendar](./snake-evening.svg)
 
@@ -73,8 +71,10 @@ I’m exploring how an agent decides what to keep in memory and when to retrieve
 
 </details>
 
+![A train crossing the workstation skyline](./showcase/rail-evening.svg)
+
 <p align="center">
-  <a href="https://github.com/ParamataChaitanya?tab=repositories">All repositories</a> · <a href="https://github.com/ParamataChaitanya">GitHub</a>
+  <a href="https://github.com/ParamataChaitanya?tab=repositories">All repositories</a> · <a href="#project-library">Back to library ↑</a>
   <!-- · <a href="https://www.linkedin.com/in/YOUR_HANDLE/">LinkedIn</a> · <a href="https://x.com/YOUR_HANDLE">X</a> -->
   <br><sub>See you in the commits.</sub><br><br>
   <img src="https://komarev.com/ghpvc/?username=ParamataChaitanya&amp;color=434354&amp;style=flat-square&amp;label=Profile+views" alt="Profile views" />
