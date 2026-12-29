@@ -51,6 +51,8 @@ Manages employee payroll through REST and SOAP web services.
 
 ## `04 / activity.log`
 
+![Neon arcade snake eating my GitHub contributions](./snake.svg)
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParamataChaitanya&amp;theme=github_dark" alt="GitHub statistics" width="320" />
   <img src="https://streak-stats.demolab.com/?user=ParamataChaitanya&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=FF69B4&amp;fire=FF69B4" alt="Total contributions and current and longest streaks" width="460" />
