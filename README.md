@@ -52,17 +52,17 @@ I’m exploring how agents use memory and retrieve information. I also keep a [c
 
 ---
 
-![After hours — a green snake eats a snapshot of my GitHub contributions](./snake.svg)
+![Evening arcade snake on my contribution calendar](./snake-evening.svg)
 
 <details>
 <summary>GitHub stats, streaks and recent activity</summary>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParamataChaitanya&amp;theme=github_dark" alt="GitHub statistics" width="320" />
-  <img src="https://streak-stats.demolab.com/?user=ParamataChaitanya&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=A6E6B2&amp;fire=A6E6B2" alt="Total contributions and current and longest streaks" width="460" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParamataChaitanya&amp;theme=radical" alt="GitHub statistics" width="320" />
+  <img src="https://streak-stats.demolab.com/?user=ParamataChaitanya&amp;hide_border=true&amp;background=141321&amp;stroke=efacbc&amp;ring=ff7195&amp;fire=ffcc75&amp;currStreakNum=ffe4cb&amp;sideNums=ffe4cb&amp;currStreakLabel=ffcc75&amp;sideLabels=ff7195&amp;dates=efacbc" alt="Total contributions and current and longest streaks" width="460" />
 </p>
 
-[![Daily contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=ParamataChaitanya&bg_color=0d1117&color=94a3b8&line=b59aed&point=a6e6b2&area=true&hide_border=true&hide_title=true)](https://github.com/ParamataChaitanya?tab=overview)
+[![Daily contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=ParamataChaitanya&bg_color=141321&color=efacbc&line=ff7195&point=ffcc75&area=true&area_color=ff7195&hide_border=true&hide_title=true)](https://github.com/ParamataChaitanya?tab=overview)
 
 
 </details>
