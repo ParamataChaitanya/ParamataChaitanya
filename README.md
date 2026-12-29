@@ -37,18 +37,37 @@ What would an AI team for a home bakery need to remember, and what should it loo
 
 One Spring Boot backend serves two kinds of clients. HR applications manage employee records through JSON REST APIs, while a SOAP service delivers payslips in XML.
 
-## On my desk
+## Languages & tools
 
-I’m exploring how agents use memory and retrieve information. I also keep a [collection of coding solutions](https://github.com/ParamataChaitanya/coding-solutions) and practice [data structures and algorithms](https://github.com/ParamataChaitanya/DSA). My reading list spans mathematics, machine learning and algorithms.
+**Programming languages**
 
 ![Python](https://img.shields.io/badge/Python-19172e?style=flat-square&logo=python&logoColor=A6E6B2)
 ![C++](https://img.shields.io/badge/C%2B%2B-19172e?style=flat-square&logo=cplusplus&logoColor=A6E6B2)
 ![Java](https://img.shields.io/badge/Java-19172e?style=flat-square&logo=openjdk&logoColor=A6E6B2)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-19172e?style=flat-square&logo=springboot&logoColor=A6E6B2)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-19172e?style=flat-square&logo=scikitlearn&logoColor=A6E6B2)
+![C](https://img.shields.io/badge/C-19172e?style=flat-square&logo=c&logoColor=A6E6B2)
+
+I use Python for machine learning and AI agents, and Java for backend services. My [LeetCode and CodeChef solutions](https://github.com/ParamataChaitanya/coding-solutions) span C++, Java and Python. In C, I’ve implemented [trees, queues, linked lists and sorting algorithms](https://github.com/ParamataChaitanya/DSA).
+
+**What I use them for**
+
+- **Machine learning** · VerifiHire uses scikit-learn for text models, pandas and NumPy for data processing, and Streamlit for the review interface.
+- **AI agents** · In Sweet Crumbs, I explored tool calls with LangChain, workflow planning with LangGraph and retrieval with ChromaDB.
+- **Backend & databases** · My payroll project uses Spring Boot, Spring Data JPA and MySQL. It exposes REST and SOAP services, with example requests for Postman and SoapUI.
+- **Web development** · My projects also include HTML, CSS and JavaScript for browser interfaces.
+
+**Development environment**
+
 ![Linux](https://img.shields.io/badge/Linux-19172e?style=flat-square&logo=linux&logoColor=A6E6B2)
 ![Git](https://img.shields.io/badge/Git-19172e?style=flat-square&logo=git&logoColor=A6E6B2)
 ![GitHub](https://img.shields.io/badge/GitHub-19172e?style=flat-square&logo=github&logoColor=A6E6B2)
+![Maven](https://img.shields.io/badge/Maven-19172e?style=flat-square&logo=apachemaven&logoColor=A6E6B2)
+
+<details>
+<summary>What I’m learning</summary>
+
+I’m exploring how an agent decides what to keep in memory and when to retrieve information from an external source. I also practice data structures and algorithms and read about the mathematics behind machine learning.
+
+</details>
 
 ---
 
