@@ -1,69 +1,75 @@
-![Chaitanya — pixel sunset over a neon grid](./sunset.svg)
+![Chaitanya at a midnight workstation overlooking a rainy city](./midnight.svg)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;size=28&amp;pause=1800&amp;color=BD68F5&amp;center=true&amp;width=460&amp;lines=%3E+Hi%2C+I%27m+Chaitanya._;%3E+Python+%2F+AI+%2F+Machine+Learning;%3E+Java+%2F+Spring+Boot+%2F+APIs" alt="Hi, I'm Chaitanya. I work with Python, machine learning, Java and Spring Boot." width="460" />
-</p>
+## Hey, I’m Chaitanya.
 
-## `01 / whoami`
+I write Python to explore machine learning and AI agents, and I build backend services with Java and Spring Boot. A question I keep coming back to is **what should someone be able to check for themselves when a model raises a warning?**
 
-I’m Chaitanya. I write Python to explore machine learning and AI agents, and I build backend services with Java and Spring Boot.
+Here’s a little test from [VerifiHire](https://github.com/ParamataChaitanya/VerifiHire). Imagine this lands in your inbox.
 
-One question behind my work on **VerifiHire** is simple. If a model flags a job offer, what should the person reading it check next? That’s what draws me to explainable AI. I want people to be able to inspect the evidence behind a score.
+> Pay a registration fee immediately to confirm your internship. WhatsApp only.
 
-Away from models and APIs, I practice [data structures and algorithms](https://github.com/ParamataChaitanya/DSA) and keep a [collection of coding solutions](https://github.com/ParamataChaitanya/coding-solutions). My reading list covers mathematics, machine learning and algorithms.
+<details>
+<summary><strong>What would you check before replying?</strong></summary>
 
-## `02 / projects`
+I’d start with the registration fee. The deadline puts pressure on you to pay, and the message gives you only one way to reach the recruiter. I’d look up the employer independently and check whether the role and the fee are genuine.
 
-### [VerifiHire](https://github.com/ParamataChaitanya/VerifiHire) · Recruitment risk analysis
+VerifiHire flags the request for payment so a person can review it. The warning alone can’t establish fraud.
 
-A Windows prototype that runs trained text models locally on a CPU. It highlights signs of recruitment fraud so a reviewer can examine the offer and decide what needs a closer look.
+</details>
 
-### [Sweet Crumbs Home Bakery](https://github.com/ParamataChaitanya/24B11AI325_DriveReady_OPC_2026) · AI agents
+## Things I’ve built
 
-For Aditya University’s Drive Ready training, I used a home bakery as a six-day case study. I started with a language model API call, connected agents to Google Sheets, then added memory, retrieval and workflow planning with LangChain and LangGraph.
+<img align="right" width="84" src="./offer.svg" alt="" />
 
-### [Employee Payroll System](https://github.com/ParamataChaitanya/employee-payroll-system) · Java backend
+### [VerifiHire](https://github.com/ParamataChaitanya/VerifiHire)
 
-A Spring Boot application that handles employee records, salary calculations and payslips. HR tools use JSON over REST, while a SOAP service distributes payslips in XML.
+The prototype behind the example above. Its text models run locally on a Windows PC, so you can try a fictional offer on a CPU without a paid API key.
 
-[Browse all repositories ↗](https://github.com/ParamataChaitanya?tab=repositories)
+<img align="right" width="84" src="./crumbs.svg" alt="" />
 
-## `03 / toolkit`
+### [Sweet Crumbs Home Bakery](https://github.com/ParamataChaitanya/24B11AI325_DriveReady_OPC_2026)
 
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=60A5FA)
-![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=93C5FD)
-![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=FB923C)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=86EFAC)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-161B22?style=flat-square&logo=scikitlearn&logoColor=FDBA74)
-![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FACC15)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F97316)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF)
+What would an AI team for a home bakery need to remember, and what should it look up? Over six days of Aditya University’s Drive Ready training, I went from one language model API call to Google Sheets tools, retrieval and workflows with LangChain and LangGraph.
 
-## Selected projects
+<img align="right" width="84" src="./payroll.svg" alt="" />
 
-**[VerifiHire](https://github.com/ParamataChaitanya/VerifiHire)**  
-Assesses recruitment fraud risk and explains why a job opportunity may look suspicious.
+### [Employee Payroll System](https://github.com/ParamataChaitanya/employee-payroll-system)
 
-**[Employee Payroll System](https://github.com/ParamataChaitanya/employee-payroll-system)**  
-Manages employee payroll through REST and SOAP web services.
+One Spring Boot backend serves two kinds of clients. HR applications manage employee records through JSON REST APIs, while a SOAP service delivers payslips in XML.
 
-[Browse all repositories →](https://github.com/ParamataChaitanya?tab=repositories)
+## On my desk
 
-## `04 / activity.log`
+I’m exploring how agents use memory and retrieve information. I also keep a [collection of coding solutions](https://github.com/ParamataChaitanya/coding-solutions) and practice [data structures and algorithms](https://github.com/ParamataChaitanya/DSA). My reading list spans mathematics, machine learning and algorithms.
 
-![Neon arcade snake eating my GitHub contributions](./snake.svg)
+![Python](https://img.shields.io/badge/Python-19172e?style=flat-square&logo=python&logoColor=A6E6B2)
+![C++](https://img.shields.io/badge/C%2B%2B-19172e?style=flat-square&logo=cplusplus&logoColor=A6E6B2)
+![Java](https://img.shields.io/badge/Java-19172e?style=flat-square&logo=openjdk&logoColor=A6E6B2)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-19172e?style=flat-square&logo=springboot&logoColor=A6E6B2)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-19172e?style=flat-square&logo=scikitlearn&logoColor=A6E6B2)
+![Linux](https://img.shields.io/badge/Linux-19172e?style=flat-square&logo=linux&logoColor=A6E6B2)
+![Git](https://img.shields.io/badge/Git-19172e?style=flat-square&logo=git&logoColor=A6E6B2)
+![GitHub](https://img.shields.io/badge/GitHub-19172e?style=flat-square&logo=github&logoColor=A6E6B2)
+
+---
+
+![After hours — a green snake eats a snapshot of my GitHub contributions](./snake.svg)
+
+<details>
+<summary>GitHub stats, streaks and recent activity</summary>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParamataChaitanya&amp;theme=github_dark" alt="GitHub statistics" width="320" />
-  <img src="https://streak-stats.demolab.com/?user=ParamataChaitanya&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=FF69B4&amp;fire=FF69B4" alt="Total contributions and current and longest streaks" width="460" />
+  <img src="https://streak-stats.demolab.com/?user=ParamataChaitanya&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=A6E6B2&amp;fire=A6E6B2" alt="Total contributions and current and longest streaks" width="460" />
 </p>
 
-[![Daily contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=ParamataChaitanya&bg_color=0d1117&color=94a3b8&line=fb64b6&point=71f9ef&area=true&hide_border=true&hide_title=true)](https://github.com/ParamataChaitanya?tab=overview)
+[![Daily contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=ParamataChaitanya&bg_color=0d1117&color=94a3b8&line=b59aed&point=a6e6b2&area=true&hide_border=true&hide_title=true)](https://github.com/ParamataChaitanya?tab=overview)
 
-## `05 / connect`
 
-[GitHub](https://github.com/ParamataChaitanya)
-<!-- · [LinkedIn](https://www.linkedin.com/in/YOUR_HANDLE/) · [X](https://x.com/YOUR_HANDLE) -->
+</details>
 
-![Profile views](https://komarev.com/ghpvc/?username=ParamataChaitanya&color=793cad&style=flat&label=Profile+views)
-
+<p align="center">
+  <a href="https://github.com/ParamataChaitanya?tab=repositories">All repositories</a> · <a href="https://github.com/ParamataChaitanya">GitHub</a>
+  <!-- · <a href="https://www.linkedin.com/in/YOUR_HANDLE/">LinkedIn</a> · <a href="https://x.com/YOUR_HANDLE">X</a> -->
+  <br><sub>See you in the commits.</sub><br><br>
+  <img src="https://komarev.com/ghpvc/?username=ParamataChaitanya&amp;color=434354&amp;style=flat-square&amp;label=Profile+views" alt="Profile views" />
+</p>
