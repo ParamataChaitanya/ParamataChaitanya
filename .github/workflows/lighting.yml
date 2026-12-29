@@ -1,0 +1,49 @@
+name: Workstation lighting
+on:
+  schedule:
+    # 06:00, 17:00 and 00:00 in India (UTC+05:30).
+    - cron: "30 0,11,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency: workstation-lighting
+
+jobs:
+  switch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Match the banner to the current time in India
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64, json, os, re, subprocess
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          def scene(hour):
+              return "midnight" if hour < 6 else "morning" if hour < 17 else "evening"
+
+          assert [scene(h) for h in (0, 5, 6, 16, 17, 23)] == [
+              "midnight", "midnight", "morning", "morning", "evening", "evening"]
+          now = datetime.now(ZoneInfo("Asia/Kolkata"))
+          theme = scene(now.hour)
+          print(now.isoformat(), theme)
+          api = ["gh", "api", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/contents/README.md"]
+          current = json.loads(subprocess.check_output(api))
+          text = base64.b64decode(current["content"]).decode()
+          pattern = r"^!\[Chaitanya at a [^\]\n]+\]\(\./(?:morning|evening|midnight)\.svg\)"
+          banner = f"![Chaitanya at a {theme} workstation overlooking the city](./{theme}.svg)"
+          updated, count = re.subn(pattern, banner, text, count=1)
+          if not count:
+              raise SystemExit("Banner format changed. Leaving README untouched.")
+          if updated == text:
+              print("Banner already matches.")
+          else:
+              payload = dict(branch="main", sha=current["sha"], message=f"Switch workstation to {theme}",
+                             content=base64.b64encode(updated.encode()).decode())
+              subprocess.run(api + ["-X", "PUT", "--input", "-", "--jq", ".commit.html_url"],
+                             input=json.dumps(payload), text=True, check=True)
