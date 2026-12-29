@@ -1,15 +1,34 @@
+![Chaitanya — pixel sunset over a neon grid](./sunset.svg)
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:2DD4BF&amp;height=175&amp;text=Chaitanya&amp;fontColor=F0FDFA&amp;fontSize=54&amp;fontAlignY=39&amp;animation=fadeIn" alt="Chaitanya" width="100%" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1700&amp;color=14B8A6&amp;center=true&amp;width=460&amp;lines=Hi%2C+I%27m+Chaitanya.;I+explore+AI+and+machine+learning.;I+build+software+with+Java+and+Python." alt="Hi, I'm Chaitanya. I explore AI and machine learning and build software with Java and Python." width="460" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;size=28&amp;pause=1800&amp;color=BD68F5&amp;center=true&amp;width=460&amp;lines=%3E+Hi%2C+I%27m+Chaitanya._;%3E+Python+%2F+AI+%2F+Machine+Learning;%3E+Java+%2F+Spring+Boot+%2F+APIs" alt="Hi, I'm Chaitanya. I work with Python, machine learning, Java and Spring Boot." width="460" />
 </p>
 
-## About me
+## `01 / whoami`
 
-I’m Chaitanya, a software developer interested in how AI and machine learning can help people make decisions. One question I like exploring is how to explain a model’s assessment so someone can judge it for themselves.
+I’m Chaitanya. I write Python to explore machine learning and AI agents, and I build backend services with Java and Spring Boot.
 
-I also enjoy the engineering behind an application, from working through algorithms in C++ to designing web services with Java and Spring Boot.
+One question behind my work on **VerifiHire** is simple. If a model flags a job offer, what should the person reading it check next? That’s what draws me to explainable AI. I want people to be able to inspect the evidence behind a score.
 
-## Tech stack
+Away from models and APIs, I practice [data structures and algorithms](https://github.com/ParamataChaitanya/DSA) and keep a [collection of coding solutions](https://github.com/ParamataChaitanya/coding-solutions). My reading list covers mathematics, machine learning and algorithms.
+
+## `02 / projects`
+
+### [VerifiHire](https://github.com/ParamataChaitanya/VerifiHire) · Recruitment risk analysis
+
+A Windows prototype that runs trained text models locally on a CPU. It highlights signs of recruitment fraud so a reviewer can examine the offer and decide what needs a closer look.
+
+### [Sweet Crumbs Home Bakery](https://github.com/ParamataChaitanya/24B11AI325_DriveReady_OPC_2026) · AI agents
+
+For Aditya University’s Drive Ready training, I used a home bakery as a six-day case study. I started with a language model API call, connected agents to Google Sheets, then added memory, retrieval and workflow planning with LangChain and LangGraph.
+
+### [Employee Payroll System](https://github.com/ParamataChaitanya/employee-payroll-system) · Java backend
+
+A Spring Boot application that handles employee records, salary calculations and payslips. HR tools use JSON over REST, while a SOAP service distributes payslips in XML.
+
+[Browse all repositories ↗](https://github.com/ParamataChaitanya?tab=repositories)
+
+## `03 / toolkit`
 
 ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=60A5FA)
 ![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=93C5FD)
@@ -30,18 +49,19 @@ Manages employee payroll through REST and SOAP web services.
 
 [Browse all repositories →](https://github.com/ParamataChaitanya?tab=repositories)
 
-## GitHub activity
+## `04 / activity.log`
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParamataChaitanya&amp;theme=github_dark" alt="GitHub statistics" width="320" />
-  <img src="https://streak-stats.demolab.com/?user=ParamataChaitanya&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=2DD4BF&amp;fire=2DD4BF" alt="Total contributions and current and longest streaks" width="460" />
+  <img src="https://streak-stats.demolab.com/?user=ParamataChaitanya&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=FF69B4&amp;fire=FF69B4" alt="Total contributions and current and longest streaks" width="460" />
 </p>
 
-[![Daily contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=ParamataChaitanya&bg_color=0d1117&color=94a3b8&line=2dd4bf&point=93c5fd&area=true&hide_border=true&hide_title=true)](https://github.com/ParamataChaitanya?tab=overview)
+[![Daily contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=ParamataChaitanya&bg_color=0d1117&color=94a3b8&line=fb64b6&point=71f9ef&area=true&hide_border=true&hide_title=true)](https://github.com/ParamataChaitanya?tab=overview)
 
-## Connect
+## `05 / connect`
 
 [GitHub](https://github.com/ParamataChaitanya)
 <!-- · [LinkedIn](https://www.linkedin.com/in/YOUR_HANDLE/) · [X](https://x.com/YOUR_HANDLE) -->
 
-![Profile views](https://komarev.com/ghpvc/?username=ParamataChaitanya&color=0f766e&style=flat&label=Profile+views)
+![Profile views](https://komarev.com/ghpvc/?username=ParamataChaitanya&color=793cad&style=flat&label=Profile+views)
+
